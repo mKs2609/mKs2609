@@ -40,7 +40,7 @@ Investigates suspicious emails, logins and call transcripts with read-only tools
 </ul>
 <code>Java</code> <code>Spring Boot</code> <code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Docker</code>
 <br><br>
-<a href="https://github.com/mKs2609/casewright"><b>Code</b></a> · <a href="https://github.com/mKs2609/casewright/blob/main/docs/EVALUATION.md"><b>Evaluation</b></a> · <a href="https://github.com/mKs2609/casewright/blob/main/SECURITY.md"><b>Security</b></a> · <a href="https://github.com/mKs2609/casewright/actions/workflows/ci.yml"><img src="https://github.com/mKs2609/casewright/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
+<a href="https://codespaces.new/mKs2609/casewright?quickstart=1"><b>Try it</b></a> · <a href="https://github.com/mKs2609/casewright"><b>Code</b></a> · <a href="https://github.com/mKs2609/casewright/blob/main/docs/EVALUATION.md"><b>Evaluation</b></a> · <a href="https://github.com/mKs2609/casewright/blob/main/SECURITY.md"><b>Security</b></a> · <a href="https://github.com/mKs2609/casewright/actions/workflows/ci.yml"><img src="https://github.com/mKs2609/casewright/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
 </td>
 </tr>
 <tr>
@@ -129,7 +129,7 @@ A three-minute wellness check-in for students and a risk dashboard for the couns
 
 ## Right now
 
-- **Taking Casewright live:** the public demo mode and its containers are built and tested in CI; putting it on a free server is next
+- **Try Casewright yourself:** one click runs the whole system in your own [GitHub Codespace](https://codespaces.new/mKs2609/casewright?quickstart=1), with made-up attack scenarios to fire and nothing real ever blocked
 - **Looking for** a software engineering or AI engineering internship in 2027: [mohitks2609@gmail.com](mailto:mohitks2609@gmail.com)
 
 <sub>Certifications: IBM SkillsBuild ([Build an AI Agent](https://www.credly.com/go/qDTQDkTv), [Craft Precise Prompts](https://www.credly.com/go/xZLCrnDe)) · Anthropic [Claude 101](https://github.com/mKs2609/mKs2609/blob/main/certificates/certificate-anthropic.pdf) · Forage job simulations ([Deloitte Cyber Security](https://github.com/mKs2609/mKs2609/blob/main/certificates/Cyber_job_Deloitte_certificate.pdf), [Tata GenAI Data Analytics](https://github.com/mKs2609/mKs2609/blob/main/certificates/genai_tata_jobsimulation_certificate.pdf))</sub>
