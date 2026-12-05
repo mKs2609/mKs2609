@@ -14,10 +14,10 @@
 
 ---
 
-Third-year B.Tech AI & Data Science student at VIPS-TC, New Delhi (GGSIPU, 2024–2028, CGPA 8.45). I take projects from the database schema to the live URL, on my own: every project below has an automated test suite and CI on every push, and three of them are live.
+Third-year B.Tech AI & Data Science student at VIPS-TC, New Delhi (GGSIPU, 2024–2028, CGPA 8.45). I take projects from the database schema to the live URL, on my own: every project below has an automated test suite and CI on every push, two of them are live, and the third runs in your browser in one click.
 
 - **SDE Intern, Zomakarb AI Solutions** (Jul – Sep 2026): built the company's internal RAG document assistant solo, end to end, and deployed it for the team
-- **1,600+ automated tests** across Java, Python and TypeScript in the projects below
+- **2,200+ automated tests** across Java, Python and TypeScript in the projects below
 - **Every result published**, including the ones that miss their target
 
 ## Selected work
@@ -35,8 +35,8 @@ Investigates suspicious emails, logins and call transcripts with read-only tools
 <ul>
 <li>Layered defences built to hold even if the AI model is fully hijacked: a read-only tool allow-list, a risk score the AI cannot lower, human approval, and a signed append-only audit log</li>
 <li>A red-team probe on the dashboard replays a hijacked model's attacks live, and every attempt is refused or overruled</li>
-<li>Accuracy measured on 100 labelled incidents with a held-out set, and published even where it misses its target</li>
-<li>1,148 tests across three services; every pull request also runs CodeQL, OSV-Scanner and gitleaks, and boots the whole system in containers on x86 and ARM</li>
+<li>Accuracy measured on 254 labelled incidents, quoted only from a held-out set written before the latest change, and published even though it misses its target</li>
+<li>1,833 tests across three services; every pull request also runs CodeQL, OSV-Scanner and gitleaks, and boots the whole system in containers on x86 and ARM</li>
 </ul>
 <code>Java</code> <code>Spring Boot</code> <code>Python</code> <code>FastAPI</code> <code>React</code> <code>TypeScript</code> <code>PostgreSQL</code> <code>Docker</code>
 <br><br>
@@ -56,7 +56,7 @@ A forecasting and relief-logistics system built on live government flood reports
 <li>Scores 110,000+ road segments, refreshed every morning by an automated pipeline</li>
 <li>Onset AUC 0.71 on a held-out monsoon season, against 0.50 for the "same as today" baseline</li>
 <li>Relief planner written as a linear program that reports which constraint is limiting: stock, trucks or reachability</li>
-<li>324 API tests, 28 web tests, and outside-in alerting that emails me when a feed goes stale</li>
+<li>340 API tests, 28 web tests, and outside-in alerting that emails me when a feed goes stale</li>
 </ul>
 <code>Python</code> <code>FastAPI</code> <code>PostGIS</code> <code>OR-Tools</code> <code>Next.js</code> <code>MapLibre</code> <code>Docker</code>
 <br><br>
@@ -73,7 +73,7 @@ A forecasting and relief-logistics system built on live government flood reports
 <br><br>
 A multi-tenant platform that answers questions from your own documents and checks every citation against its source.
 <ul>
-<li>Hybrid retrieval: pgvector similarity merged with Postgres full-text search</li>
+<li>Hybrid retrieval (pgvector + Postgres full-text search) found the expected document for 39 of 39 test questions, against 35 for vector search alone</li>
 <li>Workspace isolation enforced by Row-Level Security on every table and the storage bucket</li>
 <li>Built-in evaluation harness that scores retrieval and answer accuracy across runs</li>
 <li>One GIN index cut keyword search from 1,716 ms to 311 ms on 20,000 chunks</li>
@@ -83,26 +83,9 @@ A multi-tenant platform that answers questions from your own documents and check
 <a href="https://rag-assistant-gamma.vercel.app"><b>Live demo</b></a> · <a href="https://github.com/mKs2609/rag-assistant"><b>Code</b></a> · <a href="https://github.com/mKs2609/rag-assistant/actions/workflows/ci.yml"><img src="https://github.com/mKs2609/rag-assistant/actions/workflows/ci.yml/badge.svg" alt="CI status"></a>
 </td>
 </tr>
-<tr>
-<td width="44%" valign="top">
-<a href="https://burnout-buster-tp2wbhw5ctpsd3ggy8yzlc.streamlit.app/"><img src="https://raw.githubusercontent.com/mKs2609/burnout-buster/main/docs/screenshots/analytics.png" alt="Burnout Buster analytics dashboard for counselors"></a>
-</td>
-<td valign="top">
-<h3>Burnout Buster</h3>
-<b>An early warning for counselors, before a student has to ask for help.</b>
-<br><br>
-A three-minute wellness check-in for students and a risk dashboard for the counselors who support them.
-<ul>
-<li>Monotonic gradient-boosting models: more sleep or more support can never raise a risk score</li>
-<li>About 83% accuracy on 1,000 held-out students (the training data is simulated, and the app says so)</li>
-<li>74 tests covering the model's guarantees, storage and UI flows</li>
-</ul>
-<code>Python</code> <code>scikit-learn</code> <code>Streamlit</code> <code>SQLAlchemy</code> <code>PostgreSQL</code>
-<br><br>
-<a href="https://burnout-buster-tp2wbhw5ctpsd3ggy8yzlc.streamlit.app/"><b>Live demo</b></a> · <a href="https://github.com/mKs2609/burnout-buster"><b>Code</b></a> · <a href="https://github.com/mKs2609/burnout-buster/actions/workflows/tests.yml"><img src="https://github.com/mKs2609/burnout-buster/actions/workflows/tests.yml/badge.svg" alt="Tests status"></a>
-</td>
-</tr>
 </table>
+
+<sub>Also built: [Burnout Buster](https://github.com/mKs2609/burnout-buster), a student burnout early-warning tool with an explainable, monotonic gradient-boosting model and a counselor dashboard (Python, scikit-learn, Streamlit).</sub>
 
 ## How I work
 
@@ -130,6 +113,8 @@ A three-minute wellness check-in for students and a risk dashboard for the couns
 ## Right now
 
 - **Try Casewright yourself:** one click runs the whole system in your own [GitHub Codespace](https://codespaces.new/mKs2609/casewright?quickstart=1), with made-up attack scenarios to fire and nothing real ever blocked
+- **Contributing to open source:** two pull requests open on [sktime](https://github.com/sktime/sktime) (time-series ML), [a bug fix](https://github.com/sktime/sktime/pull/12016) for an issue I reported and [a documentation correction](https://github.com/sktime/sktime/pull/12009), and [a feature proposal](https://github.com/deepset-ai/haystack/issues/14081) on [Haystack](https://github.com/deepset-ai/haystack) (LLM orchestration)
 - **Looking for** a software engineering or AI engineering internship in 2027: [mohitks2609@gmail.com](mailto:mohitks2609@gmail.com)
 
+<sub>Recognition: Casewright jury-reviewed in the <a href="https://www.drawerrr.com/challenge/ai-safety-and-control/prevent-irreversible-autonomous-actions">Drawerrr AI Safety and Control Challenge</a> (112 entries from 30+ countries, Nov 2026, <a href="https://www.drawerrr.com/certificate?id=DRW-2026-PIA-066">certificate</a>)</sub><br>
 <sub>Certifications: IBM SkillsBuild ([Build an AI Agent](https://www.credly.com/go/qDTQDkTv), [Craft Precise Prompts](https://www.credly.com/go/xZLCrnDe)) · Anthropic [Claude 101](https://github.com/mKs2609/mKs2609/blob/main/certificates/certificate-anthropic.pdf) · Forage job simulations ([Deloitte Cyber Security](https://github.com/mKs2609/mKs2609/blob/main/certificates/Cyber_job_Deloitte_certificate.pdf), [Tata GenAI Data Analytics](https://github.com/mKs2609/mKs2609/blob/main/certificates/genai_tata_jobsimulation_certificate.pdf))</sub>
